@@ -1,0 +1,25 @@
+fastapi
+uvicorn
+pillow
+scikit-learn
+numpy
+python-multipart
+aiofiles
+# Optional (better image/audio features)
+# torch
+# torchvision
+# librosa
+# soundfile
+
+# Live Emotion Detection Dependencies
+tensorflow>=2.13.0
+opencv-python>=4.8.0
+opencv-contrib-python>=4.8.0
+matplotlib>=3.7.0
+
+# optional heavy deps:
+# torch
+# torchvision
+# librosa
+# soundfile
+

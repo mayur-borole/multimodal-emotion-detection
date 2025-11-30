@@ -1,0 +1,24 @@
+fastapi
+uvicorn
+pillow
+scikit-learn
+numpy
+python-multipart
+requests
+
+# Live Emotion Detection Dependencies
+tensorflow>=2.13.0
+opencv-python>=4.8.0
+opencv-contrib-python>=4.8.0
+matplotlib>=3.7.0
+
+# Streamlit App Dependencies
+streamlit>=1.28.0
+google-genai
+python-dotenv
+
+# optional heavy deps:
+# torch
+# torchvision
+# librosa
+# soundfile

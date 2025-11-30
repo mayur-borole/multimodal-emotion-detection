@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Model files (large files)
+*.h5
+*.pkl
+*.pickle
+*.joblib
+
+# Data
+data/audio/
+data/image/train/
+data/image/test/
+data/image/matched/
+*.wav
+*.mp3
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# Features
+features/
+scripts/features/
+
+# Logs
+*.log
+
+# Streamlit
+.streamlit/
+
+# Screenshots
+screenshot_*.jpg
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# API Keys (important!)
+.env
+*_api_key.txt
+
+# Notebooks
+.ipynb_checkpoints/
+*.ipynb
